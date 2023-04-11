@@ -3,8 +3,8 @@
 - 此文只是日常学习LLM，顺手整理所得。
 
 #### 当前LLM模型梳理
-![Snipaste_2023-04-11_11-27-59](https://user-images.githubusercontent.com/28639377/231049001-f026c9ee-c2e1-4c01-bba1-070172db2010.png)
-- 图
+- 图来源： [A Survey of Large Language Models](https://arxiv.org/pdf/2303.18223)
+<img src="https://user-images.githubusercontent.com/28639377/231049001-f026c9ee-c2e1-4c01-bba1-070172db2010.png" alt="img" style="zoom:30%;"/>
 
 #### 羊驼家族
 - LLaMA (Meta)
@@ -14,4 +14,23 @@
     - 由**Self-Instruct: Aligning Language Model with Self Generated Instructions**论文启发，使用现有强语言模型自动生成指令数据
 - Vicuna (UC伯克利、卡内基梅隆大学、斯坦福大学和加州大学圣地亚哥分校)
     - 与GPT-4性能相匹配的LLaMA微调版本， 130亿参数
-    - 通过在ShareGPT收集用户共享对话对LLaMA进行微调而来
+    - 通过在ShareGPT收集用户共享对话对LLaMA进行微调而来，在超过90%的情况下，实现了与Bard和ChatGPT相匹配的能力
+
+    ![image](https://user-images.githubusercontent.com/28639377/231079505-74435178-f15c-41a1-9d4e-cb8537291496.png)
+    - 训练流程：
+    ```mermaid
+    flowchart LR
+    A(ShareGPT收集70k对话数据) --> B("优化Aplaca训练脚本，处理多轮对话和长序列问题") --> C("PyTorch FSDP 8个A100 一天训练") 
+    C --> D("质量评估，80个问题，用GPT-4对模型输出进行评价")
+    ```
+- 三者之间汇总对比
+   ![image](https://user-images.githubusercontent.com/28639377/231081110-c3fd8574-401a-4416-9c60-c9a23ce7bdae.png)
+- Koala(UC伯克利 AI Research Institute（BAIR）)
+
+
+
+
+
+
+
+
