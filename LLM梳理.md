@@ -39,8 +39,15 @@ C --> D("质量评估，80个问题，用GPT-4对模型输出进行评价")
    - 想让助理与我的个人/公司价值观、文化、品牌和宣言保持一致。
 #### [FreedomGPT](https://github.com/ohmplatform/FreedomGPT) (Age of AI)
 - 建立在Alpaca之上，回答问题没有偏见或偏袒，并且会毫不犹豫第回答有争议或争论性的话题
-- 克服了审查限制，在没有任何保障的情况下迎合有争议性的话题。标志是自由女神像，象征自有。
- 
+- 克服了审查限制，在没有任何保障的情况下迎合有争议性的话题。标志是自由女神像，象征自由。
+#### [ColossalChat](https://github.com/hpcaitech/ColossalAI/tree/main/applications/Chat/coati) (UC伯克利)
+- 基于LLaMA模型，只需不到100亿个参数就能达到中英文双语能力，效果与ChatGPT和GPT3.5相当。
+- 复刻了完整的RLHF过程，是目前最接近ChatGPT原始技术路线的开源项目
+- 发布了中英双语训练数据集，其中包含大约100,000个中英文问答对。该数据集是从社交媒体平台上的真实问题场景中收集和清理的，作为种子数据集，使用self-instruct进行扩展，标注成本约为900美元。
+- 与其他self-instruct方法生成的数据集相比，该数据集包含更真实和多样化的种子数据，涵盖更广泛的主题。该数据集适用于微调和RLHF训练。在提供优质数据的情况下，ColossalChat可以实现更好的对话交互，同时也支持中文。
 
+
+#### 参考资料
+- [开发者笑疯了！ LLaMa惊天泄露引爆ChatGPT平替狂潮，开源LLM领域变天](https://mp.weixin.qq.com/s/kjzRzoUenP0NYa1A9lS7Aw)
 
 
