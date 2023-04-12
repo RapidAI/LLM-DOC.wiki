@@ -1,6 +1,7 @@
 ### 引言
 - 当前LLM模型火出天际，但是做事还是需要脚踏实地。
 - 此文只是日常学习LLM，顺手整理所得。
+- 本篇博文更多侧重对话、问答类LLM上，其他方向（代码生成）这里暂不涉及，可以去看[综述](https://arxiv.org/pdf/2303.18223)来了解。
 
 ### 之前LLM模型梳理
 - 图来源： [A Survey of Large Language Models](https://arxiv.org/pdf/2303.18223) | [Github Repo](https://github.com/RUCAIBox/LLMSurvey)
