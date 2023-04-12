@@ -15,7 +15,7 @@ A --> E([Koala])
 A --> F([ChatLLaMA])
 A --> G([ColossalChat])
 
-click A "https://github.com/facebookresearch/llama" _blank
+click A href "https://github.com/facebookresearch/llama" _blank
 click B "https://github.com/tatsu-lab/stanford_alpaca" _blank
 click C "https://github.com/lm-sys/FastChat" _blank
 click D "https://github.com/ohmplatform/FreedomGPT" _blank
