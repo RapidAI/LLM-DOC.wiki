@@ -7,12 +7,12 @@
 <img src="https://user-images.githubusercontent.com/28639377/231049001-f026c9ee-c2e1-4c01-bba1-070172db2010.png" alt="img" style="zoom:30%;"/>
 
 #### 英文场景下
-- LLaMA (Meta)
+- [LLaMA](https://github.com/facebookresearch/llama) (Meta)
     - 缺乏指令微调
-- Alpaca (斯坦福)
+- [Alpaca](https://github.com/tatsu-lab/stanford_alpaca) (斯坦福)
     - 由Meta的LLaMA 7B微调而来，52k数据，性能约等于GPT-3.5
     - 由**Self-Instruct: Aligning Language Model with Self Generated Instructions**论文启发，使用现有强语言模型自动生成指令数据
-- Vicuna (UC伯克利、卡内基梅隆大学、斯坦福大学和加州大学圣地亚哥分校)
+- [Vicuna](https://github.com/lm-sys/FastChat) (UC伯克利、卡内基梅隆大学、斯坦福大学和加州大学圣地亚哥分校)
     - 与GPT-4性能相匹配的LLaMA微调版本， 130亿参数
     - 通过在ShareGPT收集用户共享对话对LLaMA进行微调而来，在超过90%的情况下，实现了与Bard和ChatGPT相匹配的能力
 
@@ -25,7 +25,7 @@
     ```
 - 三者之间汇总对比
    ![image](https://user-images.githubusercontent.com/28639377/231081110-c3fd8574-401a-4416-9c60-c9a23ce7bdae.png)
-- Koala(UC伯克利 AI Research Institute（BAIR）)
+- [Koala](https://github.com/young-geng/EasyLM) (UC伯克利 AI Research Institute（BAIR）)
    - 使用网络获取的高质量数据进行训练，可以有效地回答各种用户的查询，比Alpaca更受欢迎，至少在一半的情况下与ChatGPT的效果不相上下
    - 得出有效结论：**正确的数据可以显著改善规模更小的开源模型**
    - 研究人员专注于收集一个小型的高质量数据集，包括ChatGPT蒸馏数据、开源数据等
@@ -38,7 +38,7 @@
       - 想创建自己的个性化版本类ChatGPT助手，同时避免成本失控；
       - 想了解哪种模型架构（LLaMA、OPT、GPTJ等）最符合我在硬件、计算预算和性能方面的要求；
       - 想让助理与我的个人/公司价值观、文化、品牌和宣言保持一致。
-- FreedomGPT (Age of AI)
+- [FreedomGPT](https://github.com/ohmplatform/FreedomGPT) (Age of AI)
 
 
 
