@@ -6,7 +6,7 @@
 - 图来源： [A Survey of Large Language Models](https://arxiv.org/pdf/2303.18223)
 <img src="https://user-images.githubusercontent.com/28639377/231049001-f026c9ee-c2e1-4c01-bba1-070172db2010.png" alt="img" style="zoom:30%;"/>
 
-#### 羊驼家族
+#### 英文场景下
 - LLaMA (Meta)
     - 缺乏指令微调
 - Alpaca (斯坦福)
@@ -29,8 +29,16 @@
    - 使用网络获取的高质量数据进行训练，可以有效地回答各种用户的查询，比Alpaca更受欢迎，至少在一半的情况下与ChatGPT的效果不相上下
    - 得出有效结论：**正确的数据可以显著改善规模更小的开源模型**
    - 研究人员专注于收集一个小型的高质量数据集，包括ChatGPT蒸馏数据、开源数据等
-
-
+- [ChatLLaMA](https://github.com/nebuly-ai/nebullvm/tree/main/apps/accelerate/chatllama) (Nebuly)
+   - 一个可以使用自己的数据和尽可能少的计算量，来创建个性化的类似ChatGPT的对话助手
+   - 库的目的是通过抽象计算优化和收集大量数据所需的工作，让开发人员高枕无忧
+   - ChatLLaMA旨在帮助开发人员处理各种用例，所有用例都与RLHF训练和优化推理有关。以下是一些用例参考：
+      - 为垂直特定任务（法律、医疗、游戏、学术研究等）创建类似ChatGPT的个性化助手；
+      - 想在本地硬件基础设施上使用有限的数据，训练一个高效的类似ChatGPT的助手；
+      - 想创建自己的个性化版本类ChatGPT助手，同时避免成本失控；
+      - 想了解哪种模型架构（LLaMA、OPT、GPTJ等）最符合我在硬件、计算预算和性能方面的要求；
+      - 想让助理与我的个人/公司价值观、文化、品牌和宣言保持一致。
+- FreedomGPT (Age of AI)
 
 
 
