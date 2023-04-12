@@ -93,4 +93,5 @@ C --> D("质量评估，80个问题，用GPT-4对模型输出进行评价")
 - [训练ChatGPT的必备资源：语料、模型和代码库完全指南](https://mp.weixin.qq.com/s/6enOkW7pZsMeTpc4SODwSQ)
 - [用ChatGPT训练羊驼：「白泽」开源，轻松构建专属模型，可在线试玩
 ](https://mp.weixin.qq.com/s/zxElGfclNbBwTuDG4Qrxnw)
+- [笔记本就能运行的ChatGPT平替来了，附完整版技术报告](https://mp.weixin.qq.com/s/crpG4dtfQFe3Q7hR3oeyxQ)
 
