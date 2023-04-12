@@ -81,7 +81,8 @@ C --> D("质量评估，80个问题，用GPT-4对模型输出进行评价")
 
     ![image](https://user-images.githubusercontent.com/28639377/231458125-a9a5db5e-373b-43fc-bf59-46fe849195d8.png)
 ### [gpt4all](https://github.com/nomic-ai/gpt4all)（Nomic AI）
-- 
+- 基于GPT-3.5-Turbo的800k条数据进行训练，包括文字问题、故事描述、多轮对话和代码。
+- 该方案提供了完整的技术报告，包括收集数据、整理数据、训练代码和模型权重。
 ### [ChatYuan-large-v2](https://github.com/clue-ai/ChatYuan) （元语智能）
 - 这个模型的商业气息较浓一些。不过，这也是无奈之举。
 - ChatYuan-large-v2是一个支持中英双语的功能型对话语言大模型。ChatYuan-large-v2使用了和 v1版本相同的技术方案，在微调数据、人类反馈强化学习、思维链等方面进行了优化。
