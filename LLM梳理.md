@@ -3,7 +3,7 @@
 - 此文只是日常学习LLM，顺手整理所得。
 
 ### 之前LLM模型梳理
-- 图来源： [A Survey of Large Language Models](https://arxiv.org/pdf/2303.18223)
+- 图来源： [A Survey of Large Language Models](https://arxiv.org/pdf/2303.18223) | [Github Repo](https://github.com/RUCAIBox/LLMSurvey)
 <img src="https://user-images.githubusercontent.com/28639377/231049001-f026c9ee-c2e1-4c01-bba1-070172db2010.png" alt="img" style="zoom:30%;"/>
 
 ### 后LLaMA模型梳理
