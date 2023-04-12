@@ -9,11 +9,19 @@
 ### 后LLaMA模型梳理
 ```mermaid
 flowchart LR
-A(LLaMA) --> B("Alpaca") --> D(FreedomGPT)
-A --> C("Vicuna")
-A --> E(Koala)
-A --> F(ChatLLaMA)
-A --> G(ColossalChat)
+A([LLaMA]) --> B([Alpaca]) --> D([FreedomGPT])
+A --> C([Vicuna])
+A --> E([Koala])
+A --> F([ChatLLaMA])
+A --> G([ColossalChat])
+
+click A "https://github.com/facebookresearch/llama" _blank
+click B "https://github.com/tatsu-lab/stanford_alpaca" _blank
+click C "https://github.com/lm-sys/FastChat" _blank
+click D "https://github.com/ohmplatform/FreedomGPT" _blank
+click E "https://github.com/young-geng/EasyLM" _blank
+click F "https://github.com/nebuly-ai/nebullvm/tree/main/apps/accelerate/chatllama" _blank
+click G "https://github.com/hpcaitech/ColossalAI/tree/main/applications/Chat/coati" _blank
 ```
 
 ### [LLaMA](https://github.com/facebookresearch/llama) (Meta)
