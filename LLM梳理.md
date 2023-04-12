@@ -15,6 +15,7 @@ A --> C([Vicuna])
 A --> E([Koala])
 A --> F([ChatLLaMA])
 A --> G([ColossalChat])
+A --> H([Baize])
 
 click A href "https://github.com/facebookresearch/llama" _blank
 click B "https://github.com/tatsu-lab/stanford_alpaca" _blank
@@ -23,6 +24,7 @@ click D "https://github.com/ohmplatform/FreedomGPT" _blank
 click E "https://github.com/young-geng/EasyLM" _blank
 click F "https://github.com/nebuly-ai/nebullvm/tree/main/apps/accelerate/chatllama" _blank
 click G "https://github.com/hpcaitech/ColossalAI/tree/main/applications/Chat/coati" _blank
+click H "https://github.com/project-baize/baize-chatbot" _blank
 ```
 
 ### [LLaMA](https://github.com/facebookresearch/llama) (Meta)
@@ -81,5 +83,6 @@ C --> D("质量评估，80个问题，用GPT-4对模型输出进行评价")
 ### 参考资料
 - [开发者笑疯了！ LLaMa惊天泄露引爆ChatGPT平替狂潮，开源LLM领域变天](https://mp.weixin.qq.com/s/kjzRzoUenP0NYa1A9lS7Aw)
 - [训练ChatGPT的必备资源：语料、模型和代码库完全指南](https://mp.weixin.qq.com/s/6enOkW7pZsMeTpc4SODwSQ)
-
+- [用ChatGPT训练羊驼：「白泽」开源，轻松构建专属模型，可在线试玩
+](https://mp.weixin.qq.com/s/zxElGfclNbBwTuDG4Qrxnw)
 
