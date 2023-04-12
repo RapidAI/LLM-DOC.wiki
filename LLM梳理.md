@@ -16,6 +16,7 @@ A --> E([Koala])
 A --> F([ChatLLaMA])
 A --> G([ColossalChat])
 A --> H([Baize])
+A --> I([gpt4all])
 
 click A href "https://github.com/facebookresearch/llama" _blank
 click B "https://github.com/tatsu-lab/stanford_alpaca" _blank
@@ -25,6 +26,7 @@ click E "https://github.com/young-geng/EasyLM" _blank
 click F "https://github.com/nebuly-ai/nebullvm/tree/main/apps/accelerate/chatllama" _blank
 click G "https://github.com/hpcaitech/ColossalAI/tree/main/applications/Chat/coati" _blank
 click H "https://github.com/project-baize/baize-chatbot" _blank
+click I "https://github.com/nomic-ai/gpt4all" _blank
 ```
 
 ### [LLaMA](https://github.com/facebookresearch/llama) (Meta)
@@ -78,6 +80,8 @@ C --> D("质量评估，80个问题，用GPT-4对模型输出进行评价")
 - 作者提出一种自动收集ChatGPT对话的流水线，通过从特定数据集中采样[种子]的方式，让ChatGPT自我对话，批量生成高质量多轮对话数据集。如果使用特定领域数据集，比如医学问答数据集，就可以生成高质量垂直领域语料。
 
     ![image](https://user-images.githubusercontent.com/28639377/231458125-a9a5db5e-373b-43fc-bf59-46fe849195d8.png)
+### [gpt4all](https://github.com/nomic-ai/gpt4all)（Nomic AI）
+- 
 ### [ChatYuan-large-v2](https://github.com/clue-ai/ChatYuan) （元语智能）
 - 这个模型的商业气息较浓一些。不过，这也是无奈之举。
 - ChatYuan-large-v2是一个支持中英双语的功能型对话语言大模型。ChatYuan-large-v2使用了和 v1版本相同的技术方案，在微调数据、人类反馈强化学习、思维链等方面进行了优化。
