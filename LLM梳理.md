@@ -8,7 +8,12 @@
 
 ### 后LLaMA模型梳理
 ```mermaid
-A(LLaMA) 
+flowchart LR
+A(LLaMA) --> B("Alpaca") --> D(FreedomGPT)
+A --> C("Vicuna")
+A --> E(Koala)
+A --> F(ChatLLaMA)
+A --> G(ColossalChat)
 ```
 
 ### [LLaMA](https://github.com/facebookresearch/llama) (Meta)
