@@ -26,7 +26,9 @@
 - 三者之间汇总对比
    ![image](https://user-images.githubusercontent.com/28639377/231081110-c3fd8574-401a-4416-9c60-c9a23ce7bdae.png)
 - Koala(UC伯克利 AI Research Institute（BAIR）)
-
+   - 使用网络获取的高质量数据进行训练，可以有效地回答各种用户的查询，比Alpaca更受欢迎，至少在一半的情况下与ChatGPT的效果不相上下
+   - 得出有效结论：**正确的数据可以显著改善规模更小的开源模型**
+   - 研究人员专注于收集一个小型的高质量数据集，包括ChatGPT蒸馏数据、开源数据等
 
 
 
