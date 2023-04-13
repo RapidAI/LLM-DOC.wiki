@@ -7,6 +7,8 @@
 - 图来源： [A Survey of Large Language Models](https://arxiv.org/pdf/2303.18223) | [Github Repo](https://github.com/RUCAIBox/LLMSurvey)
 <img src="https://user-images.githubusercontent.com/28639377/231049001-f026c9ee-c2e1-4c01-bba1-070172db2010.png" alt="img" style="zoom:30%;"/>
 
+### [BLOOM](https://huggingface.co/bigscience/bloom) （BigScience）
+
 ### 后LLaMA模型梳理
 ```mermaid
 flowchart LR
@@ -31,14 +33,13 @@ click G "https://github.com/hpcaitech/ColossalAI/tree/main/applications/Chat/coa
 click H "https://github.com/project-baize/baize-chatbot" _blank
 click I "https://github.com/nomic-ai/gpt4all" _blank
 ```
-### [BLOOM](https://huggingface.co/bigscience/bloom) （BigScience）
-
 ### [LLaMA](https://github.com/facebookresearch/llama) (Meta)
 - 缺乏指令微调
 ### [Alpaca](https://github.com/tatsu-lab/stanford_alpaca) (斯坦福)
 - 由Meta的LLaMA 7B微调而来，52k数据，性能约等于GPT-3.5
 - 由**Self-Instruct: Aligning Language Model with Self Generated Instructions**论文启发，使用现有强语言模型自动生成指令数据
 - 衍生项目：
+   - [alpaca-lora](https://github.com/tloen/alpaca-lora)
    - [Chinese-alpaca-lora](https://github.com/LC1332/Chinese-alpaca-lora)
    - [japanese-alpaca-lora](https://github.com/masa3141/japanese-alpaca-lora)
 ### [Vicuna](https://github.com/lm-sys/FastChat) (UC伯克利、卡内基梅隆大学、斯坦福大学和加州大学圣地亚哥分校)
