@@ -28,6 +28,7 @@ click G "https://github.com/hpcaitech/ColossalAI/tree/main/applications/Chat/coa
 click H "https://github.com/project-baize/baize-chatbot" _blank
 click I "https://github.com/nomic-ai/gpt4all" _blank
 ```
+### [BLOOM](https://huggingface.co/bigscience/bloom) （BigScience）
 
 ### [LLaMA](https://github.com/facebookresearch/llama) (Meta)
 - 缺乏指令微调
@@ -92,6 +93,10 @@ C --> D("质量评估，80个问题，用GPT-4对模型输出进行评价")
 ### [Firefly](https://github.com/yangjianxin1/Firefly)（yangjianxin1）
 - Firefly（流萤） 是一个开源的中文对话式大语言模型，使用指令微调（Instruction Tuning）在中文数据集上进行调优。同时使用了词表裁剪、ZeRO、张量并行等技术，有效降低显存消耗和提高训练效率。 在训练中，使用了更小的模型参数量，以及更少的计算资源。构造了许多与中华文化相关的数据，以提升模型这方面的表现，如对联、作诗、文言文翻译、散文、金庸小说等。
 - 因为该项目首先采用[LLMPrunner](https://github.com/yangjianxin1/LLMPruner)对原始BLOOM模型进行此表裁剪，所以效果有限，优势在于小，缺点也在这里。
+
+### [BELLE](https://github.com/LianjiaTech/BELLE) （链家）
+
+### [ChatGLM-6B](https://github.com/THUDM/ChatGLM-6B) （https://github.com/THUDM/ChatGLM-6B）（清华）
 
 
 ### 参考资料
