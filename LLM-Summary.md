@@ -96,8 +96,10 @@ C --> D("质量评估，80个问题，用GPT-4对模型输出进行评价")
 
 ### [BELLE](https://github.com/LianjiaTech/BELLE) （链家）
 
-### [ChatGLM-6B](https://github.com/THUDM/ChatGLM-6B) ）（清华）
+### [ChatGLM-6B](https://github.com/THUDM/ChatGLM-6B) （清华）
 
+### [langchain-ChatGLM](https://github.com/imClumsyPanda/langchain-ChatGLM) （[imClumsyPanda](https://github.com/imClumsyPanda)）
+- 该项目是基于本地知识的ChatGLM应用实现。基于本地文档类知识来增强ChatGLM的回答。
 
 ### 参考资料
 - [开发者笑疯了！ LLaMa惊天泄露引爆ChatGPT平替狂潮，开源LLM领域变天](https://mp.weixin.qq.com/s/kjzRzoUenP0NYa1A9lS7Aw)
