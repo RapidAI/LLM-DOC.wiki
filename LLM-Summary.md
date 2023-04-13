@@ -11,6 +11,9 @@
 ```mermaid
 flowchart LR
 A([LLaMA]) --> B([Alpaca]) --> D([FreedomGPT])
+B --> B_1(Chinese-alpaca-lora)
+B --> B_2(japanese-alpaca-lora)
+
 A --> C([Vicuna])
 A --> E([Koala])
 A --> F([ChatLLaMA])
@@ -35,6 +38,9 @@ click I "https://github.com/nomic-ai/gpt4all" _blank
 ### [Alpaca](https://github.com/tatsu-lab/stanford_alpaca) (斯坦福)
 - 由Meta的LLaMA 7B微调而来，52k数据，性能约等于GPT-3.5
 - 由**Self-Instruct: Aligning Language Model with Self Generated Instructions**论文启发，使用现有强语言模型自动生成指令数据
+- 衍生项目：
+   - [Chinese-alpaca-lora](https://github.com/LC1332/Chinese-alpaca-lora)
+   - [japanese-alpaca-lora](https://github.com/masa3141/japanese-alpaca-lora)
 ### [Vicuna](https://github.com/lm-sys/FastChat) (UC伯克利、卡内基梅隆大学、斯坦福大学和加州大学圣地亚哥分校)
 - 与GPT-4性能相匹配的LLaMA微调版本， 130亿参数
 - 通过在ShareGPT收集用户共享对话对LLaMA进行微调而来，在超过90%的情况下，实现了与Bard和ChatGPT相匹配的能力
