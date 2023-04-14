@@ -15,6 +15,7 @@ flowchart LR
 A([LLaMA]) --> B([Alpaca]) --> D([FreedomGPT])
 B --> B_1(Chinese-alpaca-lora)
 B --> B_2(japanese-alpaca-lora)
+B --> B_3(Wombat)
 
 A --> C([Vicuna])
 A --> E([Koala])
@@ -42,6 +43,8 @@ click I "https://github.com/nomic-ai/gpt4all" _blank
    - [alpaca-lora](https://github.com/tloen/alpaca-lora)
    - [Chinese-alpaca-lora](https://github.com/LC1332/Chinese-alpaca-lora)
    - [japanese-alpaca-lora](https://github.com/masa3141/japanese-alpaca-lora)
+   - [Wombat](https://github.com/GanjinZero/RRHF#wombat-build-your-own-chatbot)
+       - 提出无需强化学习的对齐方法训练语言模型
 ### [Vicuna](https://github.com/lm-sys/FastChat) (UC伯克利、卡内基梅隆大学、斯坦福大学和加州大学圣地亚哥分校)
 - 与GPT-4性能相匹配的LLaMA微调版本， 130亿参数
 - 通过在ShareGPT收集用户共享对话对LLaMA进行微调而来，在超过90%的情况下，实现了与Bard和ChatGPT相匹配的能力
@@ -110,6 +113,7 @@ C --> D("质量评估，80个问题，用GPT-4对模型输出进行评价")
 - 整体流程如下图：
 
   ![image](https://user-images.githubusercontent.com/28639377/231769503-c55e8c91-6f8f-4f3d-8e1d-8415fe09359c.png)
+
 
 ### 参考资料
 - [开发者笑疯了！ LLaMa惊天泄露引爆ChatGPT平替狂潮，开源LLM领域变天](https://mp.weixin.qq.com/s/kjzRzoUenP0NYa1A9lS7Aw)
