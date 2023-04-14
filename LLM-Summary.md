@@ -114,6 +114,7 @@ C --> D("质量评估，80个问题，用GPT-4对模型输出进行评价")
 
   ![image](https://user-images.githubusercontent.com/28639377/231769503-c55e8c91-6f8f-4f3d-8e1d-8415fe09359c.png)
 
+### [Dolly 2.0](https://huggingface.co/databricks/dolly-v2-12b) （[databricks](https://huggingface.co/databricks)）
 
 ### 参考资料
 - [开发者笑疯了！ LLaMa惊天泄露引爆ChatGPT平替狂潮，开源LLM领域变天](https://mp.weixin.qq.com/s/kjzRzoUenP0NYa1A9lS7Aw)
@@ -121,4 +122,5 @@ C --> D("质量评估，80个问题，用GPT-4对模型输出进行评价")
 - [用ChatGPT训练羊驼：「白泽」开源，轻松构建专属模型，可在线试玩
 ](https://mp.weixin.qq.com/s/zxElGfclNbBwTuDG4Qrxnw)
 - [笔记本就能运行的ChatGPT平替来了，附完整版技术报告](https://mp.weixin.qq.com/s/crpG4dtfQFe3Q7hR3oeyxQ)
+- [世界首款真开源类ChatGPT大模型Dolly 2.0，可随意修改商用](https://www.thepaper.cn/newsDetail_forward_22684408)
 
