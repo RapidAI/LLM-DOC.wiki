@@ -40,7 +40,8 @@ click I "https://github.com/nomic-ai/gpt4all" _blank
 - 由Meta的LLaMA 7B微调而来，52k数据，性能约等于GPT-3.5
 - 由**Self-Instruct: Aligning Language Model with Self Generated Instructions**论文启发，使用现有强语言模型自动生成指令数据
 - 衍生项目：
-   - [alpaca-lora](https://github.com/tloen/alpaca-lora)
+   - [Alpaca-LoRA](https://github.com/tloen/alpaca-lora): 开启了LLaMA模型上LoRA微调
+   - [Chinese-LLaMA-Alpaca](https://github.com/ymcui/Chinese-LLaMA-Alpaca) 
    - [Chinese-alpaca-lora](https://github.com/LC1332/Chinese-alpaca-lora)
    - [japanese-alpaca-lora](https://github.com/masa3141/japanese-alpaca-lora)
    - [Wombat](https://github.com/GanjinZero/RRHF#wombat-build-your-own-chatbot)
