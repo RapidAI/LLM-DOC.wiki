@@ -78,7 +78,7 @@ C --> D("质量评估，80个问题，用GPT-4对模型输出进行评价")
 ### [ColossalChat](https://github.com/hpcaitech/ColossalAI/tree/main/applications/Chat/coati) (UC伯克利)
 - 基于LLaMA模型，只需不到100亿个参数就能达到中英文双语能力，效果与ChatGPT和GPT3.5相当。
 - 复刻了完整的RLHF过程，是目前最接近ChatGPT原始技术路线的开源项目
-- 发布了中英双语训练数据集，其中包含大约100,000个中英文问答对。
+- 使用了[InstrutionWild](https://github.com/XueFuzhao/InstructionWild)中英双语训练数据集，其中包含大约100,000个中英文问答对。
     - 该数据集是从社交媒体平台上的真实问题场景中收集和清理的，作为种子数据集，使用self-instruct进行扩展，标注成本约为900美元。
     - 与其他self-instruct方法生成的数据集相比，该数据集包含更真实和多样化的种子数据，涵盖更广泛的主题。该数据集适用于微调和RLHF训练。
     - 在提供优质数据的情况下，ColossalChat可以实现更好的对话交互，同时也支持中文。
