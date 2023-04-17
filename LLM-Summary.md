@@ -116,6 +116,9 @@ C --> D("质量评估，80个问题，用GPT-4对模型输出进行评价")
 
 ### [Dolly 2.0](https://huggingface.co/databricks/dolly-v2-12b) （[databricks](https://huggingface.co/databricks)）
 
+### [IDPChat](https://github.com/BaihaiAI/IDPChat) （白海）
+- 中文多模态模型，基于预训练大模型LLaMA和开源
+
 ### 参考资料
 
 <details>
