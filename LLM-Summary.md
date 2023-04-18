@@ -8,6 +8,10 @@
 <img src="https://user-images.githubusercontent.com/28639377/231049001-f026c9ee-c2e1-4c01-bba1-070172db2010.png" alt="img" width=80% />
 
 ### [BLOOM](https://huggingface.co/bigscience/bloom) （BigScience）
+- BLOOM是一个自回归的大模型，可根据prompt来生成连续的文本。包括46种语言和13个编程语言。
+- 参数量为1760亿个参数。和GPT一样，使用的是`decoder-only`架构。
+- 训练所用数据集基本是手搓出来的。
+- 但是要想推理起来这个模型，起码需要8个A800 80G的显卡才能推理起来。小编前不久有幸推理了一下，模型将近就有328G，真是够大的。
 
 ### 后LLaMA模型梳理
 ```mermaid
