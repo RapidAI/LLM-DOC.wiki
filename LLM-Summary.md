@@ -20,6 +20,8 @@ flowchart LR
 A([BLOOM]) --> B([Firefly])
 A --> C([BELLE])
 ```
+### [LLaMA](https://github.com/facebookresearch/llama) (Meta)
+- 缺乏指令微调
 
 ### 后LLaMA模型梳理
 ```mermaid
@@ -36,6 +38,7 @@ F --> F_1([Chinese-ChatLLaMA])
 A --> G([ColossalChat])
 A --> H([Baize])
 A --> I([gpt4all])
+A --> J([HuaTuo])
 
 click A href "https://github.com/facebookresearch/llama" _blank
 click B "https://github.com/tatsu-lab/stanford_alpaca" _blank
@@ -47,9 +50,8 @@ click G "https://github.com/hpcaitech/ColossalAI/tree/main/applications/Chat/coa
 click H "https://github.com/project-baize/baize-chatbot" _blank
 click I "https://github.com/nomic-ai/gpt4all" _blank
 click F_1 "https://github.com/ydli-ai/Chinese-ChatLLaMA" _blank
+click J "https://github.com/SCIR-HI/Huatuo-Llama-Med-Chinese" _blank
 ```
-### [LLaMA](https://github.com/facebookresearch/llama) (Meta)
-- 缺乏指令微调
 ### [Alpaca](https://github.com/tatsu-lab/stanford_alpaca) (斯坦福)
 - 由Meta的LLaMA 7B微调而来，52k数据，性能约等于GPT-3.5
 - 由**Self-Instruct: Aligning Language Model with Self Generated Instructions**论文启发，使用现有强语言模型自动生成指令数据
@@ -120,6 +122,9 @@ C --> D("质量评估，80个问题，用GPT-4对模型输出进行评价")
 ### [gpt4all](https://github.com/nomic-ai/gpt4all)（Nomic AI）
 - 基于GPT-3.5-Turbo的800k条数据进行训练，包括文字问题、故事描述、多轮对话和代码。
 - 该方案提供了完整的技术报告，包括收集数据、整理数据、训练代码和模型权重。
+
+### [Huatuo-Llama-Med-Chinese](https://github.com/SCIR-HI/Huatuo-Llama-Med-Chinese)（哈工大）
+
 ---
 ### [ChatYuan-large-v2](https://github.com/clue-ai/ChatYuan) （元语智能）
 - 这个模型的商业气息较浓一些。不过，这也是无奈之举。
@@ -151,11 +156,20 @@ C --> D("质量评估，80个问题，用GPT-4对模型输出进行评价")
 
 ### [GLM-130B](https://github.com/THUDM/GLM-130B)（清华）
 
+### 后ChatGLM梳理
+```mermaid
+flowchart LR
+A([ChatGLM]) --> B([langchain-ChatGLM])
+A --> C([ChatGLM-Med])
+```
+
 ### [langchain-ChatGLM](https://github.com/imClumsyPanda/langchain-ChatGLM) （[imClumsyPanda](https://github.com/imClumsyPanda)）
 - 该项目是基于本地知识的ChatGLM应用实现。基于本地文档类知识来增强ChatGLM的回答。这应该是最能落地的项目了。
 - 整体流程如下图：
 
   ![image](https://user-images.githubusercontent.com/28639377/231769503-c55e8c91-6f8f-4f3d-8e1d-8415fe09359c.png)
+
+### [Med-ChatGLM](https://github.com/SCIR-HI/Med-ChatGLM)（哈工大）
 
 ### [Dolly 2.0](https://huggingface.co/databricks/dolly-v2-12b) （[databricks](https://huggingface.co/databricks)）
 
