@@ -25,6 +25,7 @@ B --> B_3(Wombat)
 A --> C([Vicuna])
 A --> E([Koala])
 A --> F([ChatLLaMA])
+F --> F_1([Chinese-ChatLLaMA])
 A --> G([ColossalChat])
 A --> H([Baize])
 A --> I([gpt4all])
@@ -38,6 +39,7 @@ click F "https://github.com/nebuly-ai/nebullvm/tree/main/apps/accelerate/chatlla
 click G "https://github.com/hpcaitech/ColossalAI/tree/main/applications/Chat/coati" _blank
 click H "https://github.com/project-baize/baize-chatbot" _blank
 click I "https://github.com/nomic-ai/gpt4all" _blank
+click F_1 "https://github.com/ydli-ai/Chinese-ChatLLaMA" _blank
 ```
 ### [LLaMA](https://github.com/facebookresearch/llama) (Meta)
 - 缺乏指令微调
@@ -77,6 +79,17 @@ C --> D("质量评估，80个问题，用GPT-4对模型输出进行评价")
    - 想创建自己的个性化版本类ChatGPT助手，同时避免成本失控；
    - 想了解哪种模型架构（LLaMA、OPT、GPTJ等）最符合我在硬件、计算预算和性能方面的要求；
    - 想让助理与我的个人/公司价值观、文化、品牌和宣言保持一致。
+### [Chinese-ChatLLaMA](https://github.com/ydli-ai/Chinese-ChatLLaMA)（ydli-ai）
+- 中文对话模型ChatLLaMA、中文基础模型LLaMA-zh。
+-ChatLLaMA 支持简繁体中文、英文、日文等多语言。
+- LLaMA 在预训练阶段主要使用英文，为了将其语言能力迁移到中文上，首先进行中文增量预训练，
+- 使用的语料包括[中英平行语料](https://statmt.org/wmt18/translation-task.html#download)、[中文维基、社区互动、新闻数据](https://github.com/CLUEbenchmark/CLUECorpus2020)、[科学文献](https://github.com/ydli-ai/CSL)等。再通过 [Alpaca 指令微调](https://github.com/tatsu-lab/stanford_alpaca)得到 Chinese-ChatLLaMA。
+- **项目特点**
+  + 通过 Full-tuning （全参数训练）获得中文模型权重，提供 TencentPretrain 与 HuggingFace 版本
+  + 模型细节公开可复现，提供数据准备、模型训练和模型评估完整流程代码
+  + 提供目前最大的中文 LLaMA 模型
+  + 多种量化方案，支持 CUDA 和边缘设备部署推理
+
 ### [FreedomGPT](https://github.com/ohmplatform/FreedomGPT) (Age of AI)
 - 建立在Alpaca之上，回答问题没有偏见或偏袒，并且会毫不犹豫第回答有争议或争论性的话题
 - 克服了审查限制，在没有任何保障的情况下迎合有争议性的话题。标志是自由女神像，象征自由。
