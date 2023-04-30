@@ -53,7 +53,7 @@ click K "https://github.com/LAION-AI/Open-Assistant" _blank
 click L "https://github.com/Lightning-AI/lit-llama" _blank
 ```
 
-#### llama.cpp
+#### [llama.cpp](https://github.com/ggerganov/llama.cpp)
 在纯C/C++中推断LLaMA模型，支持LLaMA，Alpaca，GPT4All和Vicuna
 
 ### [Alpaca](https://github.com/tatsu-lab/stanford_alpaca) (斯坦福)
@@ -61,17 +61,17 @@ click L "https://github.com/Lightning-AI/lit-llama" _blank
 - 由**Self-Instruct: Aligning Language Model with Self Generated Instructions**论文启发，使用现有强语言模型自动生成指令数据
 - 衍生项目：
    - [Alpaca-LoRA](https://github.com/tloen/alpaca-lora): 开启了LLaMA模型上LoRA微调
+   - [Alpaca.cpp](https://github.com/antimatter15/alpaca.cpp): 在自己设备上本地运行类似 ChatGPT 的快速模型
    - [Chinese-LLaMA-Alpaca](https://github.com/ymcui/Chinese-LLaMA-Alpaca) 
    - [Chinese-alpaca-lora](https://github.com/LC1332/Chinese-alpaca-lora)
    - [japanese-alpaca-lora](https://github.com/masa3141/japanese-alpaca-lora)
-   - [Wombat](https://github.com/GanjinZero/RRHF#wombat-build-your-own-chatbot)
-       - 提出无需强化学习的对齐方法训练语言模型
+   - [Wombat](https://github.com/GanjinZero/RRHF#wombat-build-your-own-chatbot): 提出无需强化学习的对齐方法训练语言模型
 ### [Vicuna](https://github.com/lm-sys/FastChat) (UC伯克利、卡内基梅隆大学、斯坦福大学和加州大学圣地亚哥分校)
 - 与GPT-4性能相匹配的LLaMA微调版本， 130亿参数
 - 通过在ShareGPT收集用户共享对话对LLaMA进行微调而来，在超过90%的情况下，实现了与Bard和ChatGPT相匹配的能力
 
 ![image](https://user-images.githubusercontent.com/28639377/231079505-74435178-f15c-41a1-9d4e-cb8537291496.png)
-- 训练流程：
+
 ```mermaid
 flowchart LR
 A(ShareGPT收集70k对话数据) --> B("优化Aplaca训练脚本，处理多轮对话和长序列问题") --> C("PyTorch FSDP 8个A100 一天训练") 
@@ -79,6 +79,9 @@ C --> D("质量评估，80个问题，用GPT-4对模型输出进行评价")
 ```
 ### 三者之间汇总对比
 ![image](https://user-images.githubusercontent.com/28639377/231081110-c3fd8574-401a-4416-9c60-c9a23ce7bdae.png)
+### [MiniGPT-4](https://github.com/Vision-CAIR/MiniGPT-4)
+- 结合BLIP和Vicuna两个模型能力，可以对给定图像作chat
+![image](https://user-images.githubusercontent.com/28639377/235331229-df1b8d36-5dc8-4420-9f37-7ebf1b928f90.png)
 ### [Koala](https://github.com/young-geng/EasyLM) (UC伯克利 AI Research Institute（BAIR）)
 - 使用网络获取的高质量数据进行训练，可以有效地回答各种用户的查询，比Alpaca更受欢迎，至少在一半的情况下与ChatGPT的效果不相上下
 - 得出有效结论：**正确的数据可以显著改善规模更小的开源模型**
@@ -129,7 +132,12 @@ C --> D("质量评估，80个问题，用GPT-4对模型输出进行评价")
 
 ### [Huatuo-Llama-Med-Chinese](https://github.com/SCIR-HI/Huatuo-Llama-Med-Chinese)（哈工大）
 
----
+#### [OpenAssistant](https://github.com/LAION-AI/Open-Assistant) (LAION-AI)
+- 一种基于聊天的助手，可以理解任务，可以与第三方系统交互，并动态检索信息。
+
+#### [Lit-LLaMA](https://github.com/Lightning-AI/lit-llama) (Lightning-AI) 
+- 基于nanoGPT的LLaMA的独立实现
+
 ### [ChatYuan-large-v2](https://github.com/clue-ai/ChatYuan) （元语智能）
 - 这个模型的商业气息较浓一些。不过，这也是无奈之举。
 - ChatYuan-large-v2是一个支持中英双语的功能型对话语言大模型。ChatYuan-large-v2使用了和 v1版本相同的技术方案，在微调数据、人类反馈强化学习、思维链等方面进行了优化。
