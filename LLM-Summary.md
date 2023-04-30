@@ -17,6 +17,16 @@
 ### 后BLOOM模型梳理
 ```mermaid
 flowchart LR
+A([BLOOM]) --> B([Firefly])
+A --> C([BELLE])
+```
+
+#### [LLaMA](https://github.com/facebookresearch/llama) (Meta)
+- 缺乏指令微调
+
+#### 后LLaMA模型整理
+```mermaid
+flowchart LR
 A([LLaMA]) --> B([Alpaca]) --> D([FreedomGPT])
 B --> B_00(Alaaca-LoRA)
 B --> B_0(Alpaca.cpp)
