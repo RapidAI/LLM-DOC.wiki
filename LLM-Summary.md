@@ -168,13 +168,20 @@ C --> D("质量评估，80个问题，用GPT-4对模型输出进行评价")
 
 ### [GLM-130B](https://github.com/THUDM/GLM-130B)（清华）
 
-### 后ChatGLM梳理
+### ChatGLM周边梳理
 ```mermaid
 flowchart LR
 A([ChatGLM]) --> B([langchain-ChatGLM])
 A --> C([ChatGLM-Med])
+A --> D([ChatGLM-webui])
+A --> E([chatglm-maths])
+A --> F([CreativeChatGLM])
+A --> G([nonebot_plugin_ChatGLM6B])
 ```
-
+### [ChatGLM-webui](https://github.com/Akegarasu/ChatGLM-webui)
+### [chatglm-maths](https://github.com/yongzhuo/chatglm-maths): 数学微调
+### [CreativeChatGLM](https://github.com/ypwhs/CreativeChatGLM): 续写工具
+### [nonebot_plugin_ChatGLM6B](https://github.com/QNLanYang/nonebot_plugin_ChatGLM6B): 基于chatglm的nonebot实现
 ### [langchain-ChatGLM](https://github.com/imClumsyPanda/langchain-ChatGLM) （[imClumsyPanda](https://github.com/imClumsyPanda)）
 - 该项目是基于本地知识的ChatGLM应用实现。基于本地文档类知识来增强ChatGLM的回答。这应该是最能落地的项目了。
 - 整体流程如下图：
@@ -188,6 +195,27 @@ A --> C([ChatGLM-Med])
 ### [IDPChat](https://github.com/BaihaiAI/IDPChat) （白海）
 - 中文多模态模型，基于预训练大模型LLaMA和开源文生图预训练模型Stable Diffusion为基础，快速构建而来。
 - 开发者可以根据场景需求，便捷地对其进行微调优化。
+
+### [StableLM](https://github.com/Stability-AI/StableLM) (Stability-AI)
+- 发布这个模型的公司与发布Stable Diffusion模型是同一个公司
+- Stable LM的发布建立在EleutherAI(一个非营利性研究中心)开源早期语言模型之上的。包括GPT-J、GPT-NeoX和Pythia套件，这些模型是在 The Pile开源数据集上进行训练的(许多最近开源的大语言模型也用它训练的，包括Cerebras-GPT和Dolly-2。)
+- Stable LM是在The Pile的基础上建立的，但规模是它的三倍，包含1.5万亿条清洗、标注过的数据。官方将在适当的时候公布有关数据集的详细信 息。尽管其规模只有30亿到70亿个参数(相比之下，GPT-3有1750亿个参数)，但该数据集的丰富性使得Stable LM在对话和编码任务中表现出惊 人的高性能。
+- Stability AI还发布了一组经过指令微调的研究模型。这些微调模型使用的是最近的开源数据集的组合:Alpaca、GPT4All、Dolly、ShareGPT和 HH。这些微调模型仅用于研究目的，并根据斯坦福大学的Alpaca许可证发布，遵守非商业CC BY-NC-SA 4.0许可证。
+
+### [WebLLM](https://mlc.ai/web-llm/)（陈天奇团队）
+- 基于LLM的类ChatGPT也能引进来，而且还是不需要服务器支持、WebGPU加速
+
+### [MOSS](https://github.com/OpenLMLab/MOSS) (复旦大学自然语言处理实验室)
+- MOSS是一个支持中英双语和多种插件的开源对话语言模型，moss-moon系列模型具有160亿参数，在FP16精度下可在单张A100/A800或两张 3090显卡运行，在INT4/8精度下可在单张3090显卡运行。MOSS基座语言模型在约七千亿中英文以及代码单词上预训练得到，后续经过对话指令 微调、插件增强学习和人类偏好训练具备多轮对话能力及使用多种插件的能力。
+- 开源了模型和数据。但是还没有出相关的论文或技术报告。
+
+### [UltraChat](https://github.com/thunlp/UltraChat)（清华thunlp）
+- 该项目旨在构建一个开源、大规模、多轮的基于 Turbo APIs 的对话数据，方便研究者开发具有通用对话能力的强大语言模型。 此外，考虑到隐私保护等因素，该项目不会直接使用互联网上的数据作为提示。
+- 为了确保生成数据质量，研究者在生成过程中采用了两个独立的 ChatGPT Turbo API，其中一个模型扮演用户角色来生成问题或指令，另一个模型 生成反馈。 
+- 这个项目类似于Baize项目，但是比白泽生成的数据样式更加多样。白泽是基于种子对话和问题生成的，而UltraChat进行了细致的提示工程设计。
+
+### [Big Bang Transformer乾元](https://bbt.ssymmetry.com/model.html) （超对称技术公司）
+- [超对称联合复旦大学发布并开源120亿参数语言模型BBT-2](https://mp.weixin.qq.com/s/J6RcdoKdsOyOtqUkg6GTnA)
 
 ### 参考资料
 
