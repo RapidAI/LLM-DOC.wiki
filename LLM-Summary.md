@@ -17,16 +17,9 @@
 ### 后BLOOM模型梳理
 ```mermaid
 flowchart LR
-A([BLOOM]) --> B([Firefly])
-A --> C([BELLE])
-```
-### [LLaMA](https://github.com/facebookresearch/llama) (Meta)
-- 缺乏指令微调
-
-### 后LLaMA模型梳理
-```mermaid
-flowchart LR
 A([LLaMA]) --> B([Alpaca]) --> D([FreedomGPT])
+B --> B_00(Alaaca-LoRA)
+B --> B_0(Alpaca.cpp)
 B --> B_1(Chinese-alpaca-lora)
 B --> B_2(japanese-alpaca-lora)
 B --> B_3(Wombat)
@@ -39,7 +32,11 @@ A --> G([ColossalChat])
 A --> H([Baize])
 A --> I([gpt4all])
 A --> J([HuaTuo])
+A --> K([OpenAssistant])
+A --> L([Lit-LLaMA])
+A --> M(llama.cpp)
 
+C --> C_1([MiniGPT-4])
 click A href "https://github.com/facebookresearch/llama" _blank
 click B "https://github.com/tatsu-lab/stanford_alpaca" _blank
 click C "https://github.com/lm-sys/FastChat" _blank
@@ -51,7 +48,9 @@ click H "https://github.com/project-baize/baize-chatbot" _blank
 click I "https://github.com/nomic-ai/gpt4all" _blank
 click F_1 "https://github.com/ydli-ai/Chinese-ChatLLaMA" _blank
 click J "https://github.com/SCIR-HI/Huatuo-Llama-Med-Chinese" _blank
-```
+click C_1 "https://github.com/Vision-CAIR/MiniGPT-4" _blank
+click K "https://github.com/LAION-AI/Open-Assistant" _blank
+click L "https://github.com/Lightning-AI/lit-llama" _blank```
 ### [Alpaca](https://github.com/tatsu-lab/stanford_alpaca) (斯坦福)
 - 由Meta的LLaMA 7B微调而来，52k数据，性能约等于GPT-3.5
 - 由**Self-Instruct: Aligning Language Model with Self Generated Instructions**论文启发，使用现有强语言模型自动生成指令数据
