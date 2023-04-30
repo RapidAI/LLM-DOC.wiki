@@ -50,7 +50,12 @@ click F_1 "https://github.com/ydli-ai/Chinese-ChatLLaMA" _blank
 click J "https://github.com/SCIR-HI/Huatuo-Llama-Med-Chinese" _blank
 click C_1 "https://github.com/Vision-CAIR/MiniGPT-4" _blank
 click K "https://github.com/LAION-AI/Open-Assistant" _blank
-click L "https://github.com/Lightning-AI/lit-llama" _blank```
+click L "https://github.com/Lightning-AI/lit-llama" _blank
+```
+
+#### llama.cpp
+在纯C/C++中推断LLaMA模型，支持LLaMA，Alpaca，GPT4All和Vicuna
+
 ### [Alpaca](https://github.com/tatsu-lab/stanford_alpaca) (斯坦福)
 - 由Meta的LLaMA 7B微调而来，52k数据，性能约等于GPT-3.5
 - 由**Self-Instruct: Aligning Language Model with Self Generated Instructions**论文启发，使用现有强语言模型自动生成指令数据
