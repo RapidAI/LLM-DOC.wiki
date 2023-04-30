@@ -189,7 +189,7 @@ A --> G([nonebot_plugin_ChatGLM6B])
   ![image](https://user-images.githubusercontent.com/28639377/231769503-c55e8c91-6f8f-4f3d-8e1d-8415fe09359c.png)
 
 ### [Med-ChatGLM](https://github.com/SCIR-HI/Med-ChatGLM)（哈工大）
-
+---
 ### [Dolly 2.0](https://huggingface.co/databricks/dolly-v2-12b) （[databricks](https://huggingface.co/databricks)）
 
 ### [IDPChat](https://github.com/BaihaiAI/IDPChat) （白海）
@@ -216,6 +216,9 @@ A --> G([nonebot_plugin_ChatGLM6B])
 
 ### [Big Bang Transformer乾元](https://bbt.ssymmetry.com/model.html) （超对称技术公司）
 - [超对称联合复旦大学发布并开源120亿参数语言模型BBT-2](https://mp.weixin.qq.com/s/J6RcdoKdsOyOtqUkg6GTnA)
+
+### [Cerebras](https://huggingface.co/cerebras)
+- [免费可商用开源GPT模型问世，50G权重直接下载，性能不输GPT-3](https://www.thepaper.cn/newsDetail_forward_22548813)
 
 ### 参考资料
 
