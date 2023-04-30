@@ -132,10 +132,10 @@ C --> D("质量评估，80个问题，用GPT-4对模型输出进行评价")
 
 ### [Huatuo-Llama-Med-Chinese](https://github.com/SCIR-HI/Huatuo-Llama-Med-Chinese)（哈工大）
 
-#### [OpenAssistant](https://github.com/LAION-AI/Open-Assistant) (LAION-AI)
+### [OpenAssistant](https://github.com/LAION-AI/Open-Assistant) (LAION-AI)
 - 一种基于聊天的助手，可以理解任务，可以与第三方系统交互，并动态检索信息。
 
-#### [Lit-LLaMA](https://github.com/Lightning-AI/lit-llama) (Lightning-AI) 
+### [Lit-LLaMA](https://github.com/Lightning-AI/lit-llama) (Lightning-AI) 
 - 基于nanoGPT的LLaMA的独立实现
 
 ### [ChatYuan-large-v2](https://github.com/clue-ai/ChatYuan) （元语智能）
