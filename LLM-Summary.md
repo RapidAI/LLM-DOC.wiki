@@ -187,6 +187,7 @@ A --> D([ChatGLM-webui])
 A --> E([chatglm-maths])
 A --> F([CreativeChatGLM])
 A --> G([nonebot_plugin_ChatGLM6B])
+A --> H([wenda])
 ```
 ### [ChatGLM-webui](https://github.com/Akegarasu/ChatGLM-webui)
 ### [chatglm-maths](https://github.com/yongzhuo/chatglm-maths): 数学微调
@@ -199,6 +200,8 @@ A --> G([nonebot_plugin_ChatGLM6B])
   ![image](https://user-images.githubusercontent.com/28639377/231769503-c55e8c91-6f8f-4f3d-8e1d-8415fe09359c.png)
 
 ### [Med-ChatGLM](https://github.com/SCIR-HI/Med-ChatGLM)（哈工大）
+### [wenda](https://github.com/l15y/wenda)
+- 针对特定环境的内容生成是LLM使用中的一项重要应用，实现这一目的，主要有全量微调、lora微调、和本项目方法。但个人没有做全量微调的，lora微调只能牺牲基础能力换单任务效果（用6B模型lora调出来的单任务效果，专门设计一个0.5B模型也能实现，且推理成本更低）。
 ---
 ### [Dolly 2.0](https://huggingface.co/databricks/dolly-v2-12b) （[databricks](https://huggingface.co/databricks)）
 
