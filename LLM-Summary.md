@@ -72,7 +72,7 @@ click L "https://github.com/Lightning-AI/lit-llama" _blank
 - 衍生项目：
    - [Alpaca-LoRA](https://github.com/tloen/alpaca-lora): 开启了LLaMA模型上LoRA微调
    - [Alpaca.cpp](https://github.com/antimatter15/alpaca.cpp): 在自己设备上本地运行类似 ChatGPT 的快速模型
-   - [Chinese-LLaMA-Alpaca](https://github.com/ymcui/Chinese-LLaMA-Alpaca) 
+   - [Chinese-LLaMA-Alpaca](https://github.com/ymcui/Chinese-LLaMA-Alpaca)
    - [Chinese-alpaca-lora](https://github.com/LC1332/Chinese-alpaca-lora)
    - [japanese-alpaca-lora](https://github.com/masa3141/japanese-alpaca-lora)
    - [Wombat](https://github.com/GanjinZero/RRHF#wombat-build-your-own-chatbot): 提出无需强化学习的对齐方法训练语言模型
@@ -84,7 +84,7 @@ click L "https://github.com/Lightning-AI/lit-llama" _blank
 
 ```mermaid
 flowchart LR
-A(ShareGPT收集70k对话数据) --> B("优化Aplaca训练脚本，处理多轮对话和长序列问题") --> C("PyTorch FSDP 8个A100 一天训练") 
+A(ShareGPT收集70k对话数据) --> B("优化Aplaca训练脚本，处理多轮对话和长序列问题") --> C("PyTorch FSDP 8个A100 一天训练")
 C --> D("质量评估，80个问题，用GPT-4对模型输出进行评价")
 ```
 ### 三者之间汇总对比
@@ -138,7 +138,7 @@ C --> D("质量评估，80个问题，用GPT-4对模型输出进行评价")
 ### [OpenAssistant](https://github.com/LAION-AI/Open-Assistant) (LAION-AI)
 - 一种基于聊天的助手，可以理解任务，可以与第三方系统交互，并动态检索信息。
 
-### [Lit-LLaMA](https://github.com/Lightning-AI/lit-llama) (Lightning-AI) 
+### [Lit-LLaMA](https://github.com/Lightning-AI/lit-llama) (Lightning-AI)
 - 基于nanoGPT的LLaMA的独立实现
 
 ### [ChatYuan-large-v2](https://github.com/clue-ai/ChatYuan) （元语智能）
@@ -217,7 +217,7 @@ A --> H([wenda])
 
 ### [UltraChat](https://github.com/thunlp/UltraChat)（清华thunlp）
 - 该项目旨在构建一个开源、大规模、多轮的基于 Turbo APIs 的对话数据，方便研究者开发具有通用对话能力的强大语言模型。 此外，考虑到隐私保护等因素，该项目不会直接使用互联网上的数据作为提示。
-- 为了确保生成数据质量，研究者在生成过程中采用了两个独立的 ChatGPT Turbo API，其中一个模型扮演用户角色来生成问题或指令，另一个模型 生成反馈。 
+- 为了确保生成数据质量，研究者在生成过程中采用了两个独立的 ChatGPT Turbo API，其中一个模型扮演用户角色来生成问题或指令，另一个模型 生成反馈。
 - 这个项目类似于Baize项目，但是比白泽生成的数据样式更加多样。白泽是基于种子对话和问题生成的，而UltraChat进行了细致的提示工程设计。
 
 ### [Big Bang Transformer乾元](https://bbt.ssymmetry.com/model.html) （超对称技术公司）
@@ -225,6 +225,10 @@ A --> H([wenda])
 
 ### [Cerebras](https://huggingface.co/cerebras)
 - [免费可商用开源GPT模型问世，50G权重直接下载，性能不输GPT-3](https://www.thepaper.cn/newsDetail_forward_22548813)
+
+### [FinGPT](https://github.com/AI4Finance-Foundation/FinGPT)
+- 探索包括ChatGPT在内的大预言模型在金融领域的应用。
+- 包括智能投顾，量化交易，低代码开发三个方向。
 
 ### 参考资料
 
@@ -237,4 +241,5 @@ A --> H([wenda])
 - [笔记本就能运行的ChatGPT平替来了，附完整版技术报告](https://mp.weixin.qq.com/s/crpG4dtfQFe3Q7hR3oeyxQ)
 - [世界首款真开源类ChatGPT大模型Dolly 2.0，可随意修改商用](https://www.thepaper.cn/newsDetail_forward_22684408)
 - [中文多模态模型问世！IDPChat生成图像文字，只需5步+单GPU](https://mp.weixin.qq.com/s/xTMngVzg7URzCpErirTpzg)
+- [ChatGPT在金融领域的应用前景](https://mp.weixin.qq.com/s/OJpx4BLOkMLoSbZN3oRxnw)
 </details>
