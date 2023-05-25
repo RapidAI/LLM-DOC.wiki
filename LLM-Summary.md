@@ -230,6 +230,9 @@ A --> H([wenda])
 - 探索包括ChatGPT在内的大预言模型在金融领域的应用。
 - 包括智能投顾，量化交易，低代码开发三个方向。
 
+### [Guanaco](https://github.com/artidoro/qlora)
+- [跑分达ChatGPT的99%，人类难以分辨！开源「原驼」爆火，iPhone都能微调大模型了](https://mp.weixin.qq.com/s/1ZrPtBmgkklFk2_TvOhK_w)
+
 ### 参考资料
 
 <details>
