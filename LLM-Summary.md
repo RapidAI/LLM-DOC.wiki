@@ -3,9 +3,19 @@
 - 此文只是日常学习LLM，顺手整理所得。
 - 本篇博文更多侧重对话、问答类LLM上，其他方向（代码生成）这里暂不涉及，可以去看[综述](https://arxiv.org/pdf/2303.18223)来了解。
 
+
+### [Hugging Face开源LLM榜单](https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard)
+
+### [Guanaco（原鸵）](https://github.com/artidoro/qlora)（华盛顿大学）
+- 提取finetuning的新方法：QLoRA，来自论文[QLORA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/pdf/2305.14314.pdf)
+
+### [Falcon（猎鹰）](https://huggingface.co/tiiuae)（阿联酋技术创新研究所）
+- 2023年5月25日，阿联酋技术创新研究所宣布阿联酋首个大型人工智能模型“猎鹰 40B”开源，供研究和商业使用。Falcon 是一种具有 400 亿个参数的基础大型语言模型 (LLM)，在 1 万亿个令牌上进行了训练。
+
 ### 之前LLM模型梳理
 - 图来源： [A Survey of Large Language Models](https://arxiv.org/pdf/2303.18223) | [Github Repo](https://github.com/RUCAIBox/LLMSurvey)
 <img src="https://user-images.githubusercontent.com/28639377/231049001-f026c9ee-c2e1-4c01-bba1-070172db2010.png" alt="img" width=80% />
+
 
 ### [BLOOM](https://huggingface.co/bigscience/bloom) （BigScience）
 - BLOOM是一个自回归的大模型，可根据prompt来生成连续的文本。包括46种语言和13个编程语言。
@@ -19,7 +29,43 @@
 flowchart LR
 A([BLOOM]) --> B([Firefly])
 A --> C([BELLE])
+A --> D([TigerBot])
 ```
+
+### [TigerBot](https://github.com/TigerResearch/TigerBot)（虎博科技）
+- TigerBot 是一个多语言多任务的大规模语言模型(LLM)。根据 OpenAI InstructGPT 论文在公开 NLP 数据集上的自动评测，TigerBot-7B 达到 OpenAI 同样大小模型的综合表现的 96%，并且这只是我们的 MVP(Minimum Viable Product，最小可行产品)，在此我们将如下探索成果开源：
+  - 模型：TigerBot-7B, TigerBot-7B-base，TigerBot-180B (research version)，
+  - 代码：基本训练和推理代码，包括双卡推理 180B 模型的量化和推理代码，
+  - 数据：预训练 100G，从 2TB 过滤后的数据中经过去噪去重清洗而得；监督微调 1G 或 100 万条数据，按比例涵盖用户指令常见的 10 大类 120 小类任务，
+  - API: chat, plugin, finetune, 让用户能在半小时内无代码的训练和使用专属于自己的大模型和数据，
+  - 领域数据：涵盖金融，法律，百科，广邀大模型应用开发者，一起打造中国的世界级的应用。
+- 我们在 BLOOM 基础上，在模型架构和算法上做了如下优化：
+  - 指令完成监督微调的创新算法以获得更好的可学习型(learnability)，
+  - 运用 ensemble 和 probabilistic modeling 的方法实现更可控的事实性(factuality)和创造性(generativeness)，
+  - 在并行训练上，我们突破了 deep-speed 等主流框架中若干内存和通信问题，使得在千卡环境下数月无间断，
+  - 对中文语言的更不规则的分布，从 tokenizer 到训练算法上做了更适合的算法优化。
+
+### [Firefly](https://github.com/yangjianxin1/Firefly)（yangjianxin1）
+- Firefly（流萤） 是一个开源的中文对话式大语言模型，基于BLOOM模型，使用指令微调（Instruction Tuning）在中文数据集上进行调优。同时使用了词表裁剪、ZeRO、张量并行等技术，有效降低显存消耗和提高训练效率。 在训练中，使用了更小的模型参数量，以及更少的计算资源。构造了许多与中华文化相关的数据，以提升模型这方面的表现，如对联、作诗、文言文翻译、散文、金庸小说等。
+- 因为该项目首先采用[LLMPrunner](https://github.com/yangjianxin1/LLMPruner)对原始BLOOM模型进行此表裁剪，所以效果有限，优势在于小，缺点也在这里。
+
+### [BELLE](https://github.com/LianjiaTech/BELLE) （链家）
+- 本项目重点关注在开源预训练大语言模型的基础上，如何得到一个尽可能效果好的具有指令表现能力的语言模型，降低大家研究此方面工作的门槛，重点在于中文大语言模型。
+- 针对中文做了优化，模型调优仅使用了由ChatGPT生产的数据（不包含任何其他数据）
+- 调优BLOOMZ-7B1-mt模型，开放了四个不同大小规模的指令学习数据集训练模型
+
+  | Datasize| 200,000 | 600,000 | 1,000,000 | 2,000,000 |
+  | :-----: | :-----: | :-----: | :-----: | :-----: |
+  | Finetuned Model | [BELLE-7B-0.2M](https://huggingface.co/BelleGroup/BELLE-7B-0.2M) | [BELLE-7B-0.6M](https://huggingface.co/BelleGroup/BELLE-7B-0.6M) | [BELLE-7B-1M](https://huggingface.co/BelleGroup/BELLE-7B-1M) | [BELLE-7B-2M](https://huggingface.co/BelleGroup/BELLE-7B-2M) |
+* 基于[Meta LLaMA](https://github.com/facebookresearch/llama)实现调优的模型：[BELLE-LLaMA-7B-0.6M-enc](https://huggingface.co/BelleGroup/BELLE-LLaMA-7B-0.6M-enc)
+, [BELLE-LLaMA-7B-2M-enc](https://huggingface.co/BelleGroup/BELLE-LLaMA-7B-2M-enc)
+, [BELLE-LLaMA-7B-2M-gptq-enc](https://huggingface.co/BelleGroup/BELLE-LLaMA-7B-2M-gptq-enc)
+, [BELLE-LLaMA-13B-2M-enc](https://huggingface.co/BelleGroup/BELLE-LLaMA-13B-2M-enc)。请参考[Meta LLaMA的License](https://github.com/facebookresearch/llama/blob/main/LICENSE)
+- 值得说明的是，该项目开源了一批由ChatGPT生成的中文数据集，具体如下：
+  - [1.5M中文数据集](https://github.com/LianjiaTech/BELLE/tree/main/1.5M)：包含不同指令类型、不同领域的子集。
+  - [10M中文数据集](https://github.com/LianjiaTech/BELLE/tree/main/10M)，包括25w条中文数学题数据、80w条用户与助手对话数据、40w条给定角色的多轮对话数据、200w条多样化指令任务数据。
+- ⚠️ 数据集开源协议均为GPL3.0，使用请注意。
+
 
 #### [LLaMA](https://github.com/facebookresearch/llama) (Meta)
 - 缺乏指令微调
@@ -145,27 +191,6 @@ C --> D("质量评估，80个问题，用GPT-4对模型输出进行评价")
 - 这个模型的商业气息较浓一些。不过，这也是无奈之举。
 - ChatYuan-large-v2是一个支持中英双语的功能型对话语言大模型。ChatYuan-large-v2使用了和 v1版本相同的技术方案，在微调数据、人类反馈强化学习、思维链等方面进行了优化。
 - ChatYuan-large-v2是ChatYuan系列中以轻量化实现高质量效果的模型之一，用户可以在消费级显卡、 PC甚至手机上进行推理（INT4 最低只需 400M ）。
-
-### [Firefly](https://github.com/yangjianxin1/Firefly)（yangjianxin1）
-- Firefly（流萤） 是一个开源的中文对话式大语言模型，基于BLOOM模型，使用指令微调（Instruction Tuning）在中文数据集上进行调优。同时使用了词表裁剪、ZeRO、张量并行等技术，有效降低显存消耗和提高训练效率。 在训练中，使用了更小的模型参数量，以及更少的计算资源。构造了许多与中华文化相关的数据，以提升模型这方面的表现，如对联、作诗、文言文翻译、散文、金庸小说等。
-- 因为该项目首先采用[LLMPrunner](https://github.com/yangjianxin1/LLMPruner)对原始BLOOM模型进行此表裁剪，所以效果有限，优势在于小，缺点也在这里。
-
-### [BELLE](https://github.com/LianjiaTech/BELLE) （链家）
-- 本项目重点关注在开源预训练大语言模型的基础上，如何得到一个尽可能效果好的具有指令表现能力的语言模型，降低大家研究此方面工作的门槛，重点在于中文大语言模型。
-- 针对中文做了优化，模型调优仅使用了由ChatGPT生产的数据（不包含任何其他数据）
-- 调优BLOOMZ-7B1-mt模型，开放了四个不同大小规模的指令学习数据集训练模型
-
-  | Datasize| 200,000 | 600,000 | 1,000,000 | 2,000,000 |
-  | :-----: | :-----: | :-----: | :-----: | :-----: |
-  | Finetuned Model | [BELLE-7B-0.2M](https://huggingface.co/BelleGroup/BELLE-7B-0.2M) | [BELLE-7B-0.6M](https://huggingface.co/BelleGroup/BELLE-7B-0.6M) | [BELLE-7B-1M](https://huggingface.co/BelleGroup/BELLE-7B-1M) | [BELLE-7B-2M](https://huggingface.co/BelleGroup/BELLE-7B-2M) |
-* 基于[Meta LLaMA](https://github.com/facebookresearch/llama)实现调优的模型：[BELLE-LLaMA-7B-0.6M-enc](https://huggingface.co/BelleGroup/BELLE-LLaMA-7B-0.6M-enc)
-, [BELLE-LLaMA-7B-2M-enc](https://huggingface.co/BelleGroup/BELLE-LLaMA-7B-2M-enc)
-, [BELLE-LLaMA-7B-2M-gptq-enc](https://huggingface.co/BelleGroup/BELLE-LLaMA-7B-2M-gptq-enc)
-, [BELLE-LLaMA-13B-2M-enc](https://huggingface.co/BelleGroup/BELLE-LLaMA-13B-2M-enc)。请参考[Meta LLaMA的License](https://github.com/facebookresearch/llama/blob/main/LICENSE)
-- 值得说明的是，该项目开源了一批由ChatGPT生成的中文数据集，具体如下：
-  - [1.5M中文数据集](https://github.com/LianjiaTech/BELLE/tree/main/1.5M)：包含不同指令类型、不同领域的子集。
-  - [10M中文数据集](https://github.com/LianjiaTech/BELLE/tree/main/10M)，包括25w条中文数学题数据、80w条用户与助手对话数据、40w条给定角色的多轮对话数据、200w条多样化指令任务数据。
-- ⚠️ 数据集开源协议均为GPL3.0，使用请注意。
 
 ### [ChatGLM-6B](https://github.com/THUDM/ChatGLM-6B) （清华）
 
