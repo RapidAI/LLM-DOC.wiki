@@ -1,8 +1,12 @@
+
+### [Awesome-Chinese-LLM](https://github.com/HqWu-HITCS/Awesome-Chinese-LLM)
+![image](https://github.com/RapidAI/LLM-DOC/assets/28639377/d8712ae0-d0a6-457c-a530-48c82f860983)
+
+
 ### 引言
 - 当前LLM模型火出天际，但是做事还是需要脚踏实地。
 - 此文只是日常学习LLM，顺手整理所得。
 - 本篇博文更多侧重对话、问答类LLM上，其他方向（代码生成）这里暂不涉及，可以去看[综述](https://arxiv.org/pdf/2303.18223)来了解。
-
 
 ### [Hugging Face开源LLM榜单](https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard)
 
